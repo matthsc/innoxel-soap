@@ -64,7 +64,7 @@
     "release-it": "^21.1.2",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "fflate": "0.8.2"
